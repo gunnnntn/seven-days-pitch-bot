@@ -8,7 +8,8 @@ The Investor, 86 out of 100: The unread list is the part I trust, because a tool
 
 
 def main():
-    assert 1 <= len(ENTRY) <= 1000, len(ENTRY)
+    assert len(ENTRY) == 859, len(ENTRY)
+    assert "http" not in ENTRY
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     try:
         os.makedirs(out_dir, exist_ok=True)
